@@ -1084,7 +1084,6 @@ namespace UltrakULL.json
         // (GetValue on a missing field throws).
         private static readonly object SubtitleFieldsLock = new object();
         private static readonly Dictionary<string, FieldInfo> SubtitleFields = new Dictionary<string, FieldInfo>();
-
         public string GetField(string name)
         {
             FieldInfo field;
@@ -1413,7 +1412,6 @@ namespace UltrakULL.json
             throw new NotSupportedException("MetadataConverter is read-only; default serialization emits the canonical key names.");
         }
     }
-
     public class IntermissionStrings
     {
         public string act1_intermission_first1;
@@ -2499,7 +2497,6 @@ namespace UltrakULL.json
         public string assists_autoAim;
         public string assists_autoAimPercent;
         public string assists_enemySilhouettes;
-        public string assists_enemySilhouettesOutlines;
         public string assists_enemySilhouettesDistance;
         public string assists_enemySilhouettesDistanceMinimum;
         public string assists_enemySilhouettesNone;
@@ -2536,7 +2533,6 @@ namespace UltrakULL.json
         public string colors_variationGreen;
         public string colors_variationRed;
         public string colors_variationGold;
-        public string colors_enemies;
 
         public string save_select;
         public string save_selected;
@@ -2846,6 +2842,8 @@ namespace UltrakULL.json
 
         public string act2_greedSecret_transactionComplete1;
         public string act2_greedSecret_transactionComplete2;
+		public string act2_greedSecret_transactionCompleteOne;
+        public string act2_greedSecret_transactionCompleteSec;
 
         public string act2_greed_secretDoor;
 
@@ -3587,6 +3585,8 @@ namespace UltrakULL.json
         public string endstats_assistsUsed;
         public string endstats_noRestarts;
         public string endstats_restarts;
+		public string endstats_second;
+		public string endstats_many;
         public string endstats_noDamage;
 
         public string weapons_unavailable;
@@ -3881,6 +3881,10 @@ namespace UltrakULL.json
         public string installed_empty;
         public string installed_rescan;
         public string settings_title;
+		public string settings_ActiveDubbing;
+		public string settings_ExtraDubbing;
+		public string settings_BookDubbing;
+		public string settings_ReplaceTextures;
         public string settings_open_folder;
         public string details_empty;
         public string builtin_english_description;
@@ -3888,6 +3892,10 @@ namespace UltrakULL.json
         public string authors_section;
         public string description_section;
         public string social_links_section;
+		public string tooltip_refresh;
+		public string tooltip_tour;
+		public string toggle_guide;
+		
 
         // Product tour (item 13).
         public string tour_welcome_title;
