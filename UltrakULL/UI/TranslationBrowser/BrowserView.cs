@@ -429,13 +429,13 @@ namespace UltrakULL.UI.TranslationBrowser
             TextMeshProUGUI title = UiFactory.CreateLabel(page.transform, "Title", BrowserText.SettingsTitle, 20f, StylePalette.TextPrimary, TextAlignmentOptions.Center, false);
             UiFactory.AddLayoutElement(title.gameObject, 0f, 30f, 0f, 30f, 1f, 0f);
 
-            AddNativeToggle(page.transform, "activeDubbing", "Active dubbing (replace dialogue with dubbed audio)",
+            AddNativeToggle(page.transform, "activeDubbing", BrowserText.SettingsActiveDubbing,
                 ReadConfigBool("activeDubbing", false), delegate (bool v) { WriteConfigBool("activeDubbing", v); });
-            AddNativeToggle(page.transform, "extraDubbing", "Extra dubbing (optional voiced lines)",
+            AddNativeToggle(page.transform, "extraDubbing", BrowserText.SettingsExtraDubbing,
                 ReadConfigBool("extraDubbing", false), delegate (bool v) { WriteConfigBool("extraDubbing", v); });
-            AddNativeToggle(page.transform, "bookAudioDubbing", "Book audio dubbing (books and terminals)",
+            AddNativeToggle(page.transform, "bookAudioDubbing", BrowserText.SettingsBookDubbing,
                 ReadConfigBool("bookAudioDubbing", false), delegate (bool v) { WriteConfigBool("bookAudioDubbing", v); });
-            AddNativeToggle(page.transform, "replaceTextures", "Replace textures (swap game textures with translated ones)",
+            AddNativeToggle(page.transform, "replaceTextures", BrowserText.SettingsReplaceTextures,
                 ReadConfigBool("replaceTextures", true), delegate (bool v)
                 {
                     WriteConfigBool("replaceTextures", v);
